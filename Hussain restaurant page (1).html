@@ -5,41 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="claude:search" content="A minimal restaurant website for Hussain, with a tabbed menu of famous starters, mains and desserts, illustrated dish thumbnails, opening hours, a reservation form and a FAQ. Built with plain HTML and CSS only, no JavaScript.">
 <title>Hussain</title>
-<style>
-  :root { --paper:#f5efe4; --ink:#1f1b16; --ember:#a8431d; --moss:#3e4a31; --line:#d8cfbd; }
-  body { margin:0 auto; max-width:40rem; padding:1.5rem; background:var(--paper); color:var(--ink);
-         font:1.1rem/1.6 Georgia, "Iowan Old Style", serif; }
-  header { border-bottom:2px solid var(--ink); padding-bottom:1rem; }
-  h1 { font-size:3.5rem; font-weight:400; line-height:1; margin:.5rem 0; }
-  h2 { font-size:1.6rem; font-weight:400; border-bottom:1px solid var(--ink); padding-bottom:.25rem; }
-  section { margin:3rem 0; }
-  nav a { color:var(--ink); margin-right:1.2rem; }
-
-  /* Menu tabs: radio inputs and :checked, no script */
-  .tabs input { position:absolute; opacity:0; }
-  .tabs label { display:inline-block; margin-right:1.2rem; color:var(--moss); cursor:pointer; }
-  .tabs input:checked + label { color:var(--ember); text-decoration:underline; }
-  .tabs input:focus-visible + label { outline:2px solid var(--ember); }
-  .panel { display:none; margin-top:1rem; }
-  #starters:checked ~ .panels .starters,
-  #mains:checked ~ .panels .mains,
-  #desserts:checked ~ .panels .desserts { display:block; }
-
-  .item { display:flex; align-items:center; gap:1rem; padding:.7rem 0; border-bottom:1px solid var(--line); }
-  .item .info { flex:1; }
-  .item small { display:block; color:var(--moss); font-size:.95rem; }
-  .thumb { width:64px; flex:none; font-size:2.4rem; line-height:1; text-align:center; }
-
-  table { border-collapse:collapse; width:100%; }
-  td { padding:.4rem 0; border-bottom:1px solid var(--line); }
-  td:last-child { text-align:right; }
-  details { border-bottom:1px solid var(--line); padding:.6rem 0; }
-  summary { cursor:pointer; }
-  form label { display:block; margin-top:.8rem; }
-  input, select { font:inherit; width:100%; box-sizing:border-box; padding:.4rem; margin-top:.2rem; }
-  button { font:inherit; margin-top:1rem; padding:.5rem 1.2rem; background:var(--ink); color:var(--paper); border:0; cursor:pointer; }
-  footer { border-top:2px solid var(--ink); padding-top:1rem; font-size:.95rem; color:var(--moss); }
-</style>
 </head>
 <body>
 
