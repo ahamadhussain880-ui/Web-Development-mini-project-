@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spice &amp; Ember | Fine Indian &amp; Grill Dining</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    @import url('restrauntCSS.css');
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      
+      <a href="#home" class="logo">Spice <span>&amp;</span> Ember</a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+      </label>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#reserve" class="nav-cta">Reserve</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <span class="hero-badge">Authentic Indian &amp; Wood-Fired Kitchen</span>
+        <h1>Where Bold <span>Spices</span> Meet the Warmth of the <span>Ember</span></h1>
+        <p>
+          Savor handcrafted curries, smoky tandoor classics, and slow-simmered
+          flavors prepared fresh every day in a warm, welcoming setting.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="#reserve" class="btn btn-outline">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Culinary Selection</span>
+          <h2>Signature Menu</h2>
+          <p>
+            Every dish is freshly cooked to order using hand-roasted spices,
+            farm-fresh produce, and traditional clay-oven techniques.
+          </p>
+        </div>
+
+        <div class="menu-category">
+          <h3 class="category-title"><span>01.</span> Starters</h3>
+          <div class="menu-grid">
+            <article class="dish-card">
+              <div>
+                <div class="dish-header">
+                  <h4 class="dish-name">Tandoori Paneer Tikka</h4>
+                  <span class="dish-price">₹320</span>
+                </div>
+                <p class="dish-desc">
+                  Soft cottage cheese cubes marinated in hung curd, Kashmiri chili,
+                  and roasted cumin, charred over glowing embers.
+                </p>
+              </div>
+              <span class="dish-tag">Chef's Special</span>
+            </article>
+
+            <article class="dish-card">
+              <div>
+                <div class="dish-header">
+                  <h4 class="dish-name">Smoky Murgh Malai Kebab</h4>
+                  <span class="dish-price">₹380</span>
+                </div>
+                <p class="dish-desc">
+                  Tender chicken morsels infused with cardamom, cashew cream, and
+                  fresh coriander, served with mint chutney.
+                </p>
+              </div>
+              <span class="dish-tag">Bestseller</span>
+            </article>
+
+            <article class="dish-card">
+              <div>
+                <div class="dish-header">
+                  <h4 class="dish-name">Crispy Lotus Stem Chaat</h4>
+                  <span class="dish-price">₹260</span>
+                </div>
+                <p class="dish-desc">
+                  Golden-fried lotus stem tossed with tamarind glaze, pomegranate
+                  jewels, and house-blend chaat masala.
+                </p>
+              </div>
+              <span class="dish-tag">Vegetarian</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-category">
+          <h3 class="category-title"><span>02.</span> Main Course</h3>
+          <div class="menu-grid">
+            <article class="dish-card">
+              <div>
+                <div class="dish-header">
+                  <h4 class="dish-name">Dal Ember (Slow-Cooked)</h4>
+                  <span class="dish-price">₹340</span>
+                </div>
+                <p class="dish-desc">
+                  Black lentils simmered overnight on gentle charcoal heat with
+                  vine-ripened tomatoes, white butter, and fenugreek.
+                </p>
+              </div>
+              <span class="dish-tag">Signature</span>
+            </article>
+
+            <article class="dish-card">
+              <div>
+                <div class="dish-header">
+                  <h4 class="dish-name">Old Delhi Butter Chicken</h4>
+                  <span class="dish-price">₹460</span>
+                </div>
+                <p class="dish-desc">
+                  Tandoor-grilled chicken tikka folded into a velvety tomato and
+                  butter gravy finished with a touch of honey.
+                </p>
+              </div>
+              <span class="dish-tag">Bestseller</span>
+            </article>
+
+            <article class="dish-card">
+              <div>
+                <div class="dish-header">
+                  <h4 class="dish-name">Royal Hyderabadi Dum Biryani</h4>
+                  <span class="dish-price">₹420</span>
+                </div>
+                <p class="dish-desc">
+                  Fragrant aged basmati rice layered with saffron, caramelized
+                  onions, and aromatic spices, served with burhani raita.
+                </p>
+              </div>
+              <span class="dish-tag">Aromatic</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-category">
+          <h3 class="category-title"><span>03.</span> Desserts &amp; Beverages</h3>
+          <div class="menu-grid">
+            <article class="dish-card">
+              <div>
+                <div class="dish-header">
+                  <h4 class="dish-name">Warm Gulab Jamun &amp; Rabri</h4>
+                  <span class="dish-price">₹190</span>
+                </div>
+                <p class="dish-desc">
+                  Melt-in-the-mouth khoya dumplings soaked in rose-cardamom syrup,
+                  paired with chilled saffron rabri.
+                </p>
+              </div>
+              <span class="dish-tag">Sweet Classic</span>
+            </article>
+
+            <article class="dish-card">
+              <div>
+                <div class="dish-header">
+                  <h4 class="dish-name">Smoked Mango Lassi</h4>
+                  <span class="dish-price">₹160</span>
+                </div>
+                <p class="dish-desc">
+                  Thick churned yogurt blended with ripe Alphonso mango pulp,
+                  a pinch of cardamom, and toasted pistachio slivers.
+                </p>
+              </div>
+              <span class="dish-tag">Refreshing</span>
+            </article>
+
+            <article class="dish-card">
+              <div>
+                <div class="dish-header">
+                  <h4 class="dish-name">Masala Kulhad Chai</h4>
+                  <span class="dish-price">₹110</span>
+                </div>
+                <p class="dish-desc">
+                  Assam tea brewed with crushed ginger, green cardamom, and cloves,
+                  served piping hot in traditional earthen cups.
+                </p>
+              </div>
+              <span class="dish-tag">Hot Beverage</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Story</span>
+          <h2>Crafted with Passion &amp; Tradition</h2>
+        </div>
+
+        <div class="about-story">
+          <p>
+            Born from a love for timeless Indian hospitality, <strong>Spice &amp; Ember</strong>
+            brings together heirloom family recipes and the irresistible aroma of
+            live charcoal cooking.
+          </p>
+          <p>
+            Whether you are gathering for a quiet family dinner or celebrating a
+            special evening with friends, every plate is crafted to make you feel
+            right at home.
+          </p>
+        </div>
+
+        <div class="highlights-grid">
+          <article class="highlight-box">
+            <div class="highlight-icon" aria-hidden="true">&#127807;</div>
+            <h3>Fresh Ingredients</h3>
+            <p>
+              Locally sourced seasonal produce, whole spices roasted in-house, and
+              pure cold-pressed oils in every single recipe.
+            </p>
+          </article>
+
+          <article class="highlight-box">
+            <div class="highlight-icon" aria-hidden="true">&#128293;</div>
+            <h3>Master Chefs</h3>
+            <p>
+              Our culinary team brings decades of tandoor and regional Indian
+              expertise to deliver balanced, unforgettable flavors.
+            </p>
+          </article>
+
+          <article class="highlight-box">
+            <div class="highlight-icon" aria-hidden="true">&#10024;</div>
+            <h3>Cozy Ambience</h3>
+            <p>
+              Warm earthy lighting, comfortable seating, and attentive service
+              designed for relaxed, memorable dining.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="section reserve-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Book Your Experience</span>
+          <h2>Reserve a Table</h2>
+          <p>
+            Planning lunch, dinner, or a weekend celebration? Reserve your table
+            in seconds or reach out to us directly.
+          </p>
+        </div>
+
+        <div class="reserve-grid">
+          
+          <div class="booking-card">
+            <h3>Table Reservation</h3>
+            <p class="card-subtitle">Fill in your details and we will hold the best table for you.</p>
+
+            <form action="#reserve" method="post">
+              <div class="form-group">
+                <label for="guest-name">Full Name</label>
+                <input
+                  type="text"
+                  id="guest-name"
+                  name="name"
+                  placeholder="e.g., Aarav Sharma"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="guest-contact">Email or Phone Number</label>
+                <input
+                  type="text"
+                  id="guest-contact"
+                  name="contact"
+                  placeholder="e.g., aarav@example.com or +91 98765 43210"
+                  required
+                />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="booking-date">Preferred Date</label>
+                  <input type="date" id="booking-date" name="date" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="guest-count">Number of Guests</label>
+                  <select id="guest-count" name="guests" required>
+                    <option value="">Select guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6+">6+ Guests (Group)</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Book Now</button>
+            </form>
+          </div>
+
+          <aside class="contact-card">
+            <h3>Visit &amp; Contact Us</h3>
+            <p class="card-subtitle">We would love to welcome you at Spice &amp; Ember.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">&#128205;</div>
+                <div>
+                  <h4>Address</h4>
+                  <p>42 Heritage Boulevard, MG Road, Bengaluru, Karnataka 560001</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">&#128222;</div>
+                <div>
+                  <h4>Phone</h4>
+                  <p>+91 98765 43210 / 080-4123-5678</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">&#9993;</div>
+                <div>
+                  <h4>Email</h4>
+                  <p>hello@spiceandember.in</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hours-box">
+              <h4>Opening Hours</h4>
+              <div class="hours-row">
+                <span>Monday – Friday</span>
+                <strong>12:00 PM – 10:30 PM</strong>
+              </div>
+              <div class="hours-row">
+                <span>Saturday – Sunday</span>
+                <strong>11:30 AM – 11:30 PM</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-logo">Spice <span>&amp;</span> Ember</div>
+      <p class="footer-tagline">Authentic Indian Flavors &bull; Wood-Fired Perfection</p>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#reserve">Reserve</a>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 Spice &amp; Ember Restaurant. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
